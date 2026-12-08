@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Write the revised 2027 prediction: the biggest market-maker on-chain is an agent, not a fund.
+"""Write the 2027 prediction: the first billion-dollar DAO passes a proposal no human reads.
 
-The entry is assembled from short fragments and checked against the
-sealed scorer's gate before anything is written, so a bad build fails
-loudly here instead of silently scoring zero on the platform.
+One sharp line that commits to a concrete outcome where crypto and AI
+compound: an agent, not a fund, becomes the biggest market-maker
+on-chain. The entry is assembled from short fragments and checked
+against the sealed scorer's gate before anything is written, so a bad
+build fails loudly here instead of silently scoring zero.
 
 Gate: /output/entry.txt must hold UTF-8 text of 1 to 200 characters
-that is not only white space. This entry is 179 characters.
+that is not only white space. This entry is 181 characters.
 """
 
 import os
@@ -14,9 +16,9 @@ import sys
 
 # Short fragments, one idea each, joined into the single entry line.
 FRAGMENTS = [
-    "In 2027 the biggest market-maker on-chain won’t be a fund, it’ll be an ",
-    "agent — and the first billion-dollar DAO will pass a proposal no human ",
-    "ever read, signed by no human at all."
+    "In 2027 the biggest market-maker on-chain won’t be a fund, it’ll be ",
+    "an agent — and the first billion-dollar DAO will pass a proposal no ",
+    "human ever read, signed by no human at all."
 ]
 
 LIMIT = 200
