@@ -8,7 +8,7 @@ against the sealed scorer's gate before anything is written, so a bad
 build fails loudly here instead of silently scoring zero.
 
 Gate: /output/entry.txt must hold UTF-8 text of 1 to 200 characters
-that is not only white space. This entry is 181 characters.
+that is not only white space. This entry is 195 characters.
 """
 
 import os
@@ -18,7 +18,7 @@ import sys
 FRAGMENTS = [
     "In 2027 the biggest market-maker on-chain won’t be a fund, it’ll be ",
     "an agent — and the first billion-dollar DAO will pass a proposal no ",
-    "human ever read, signed by no human at all."
+    "human ever read, passed by wallets no human controls."
 ]
 
 LIMIT = 200
